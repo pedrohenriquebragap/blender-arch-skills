@@ -1,0 +1,14 @@
+description = "Run automated Blender architectural QA — dimensional tolerances, grounding, overlaps, mesh quality, and visual proof"
+
+prompt = """
+Invoke the `verification-driven-modeling` and `viewport-and-render-inspection` skills.
+
+Execute a structured verification pass on the current Blender scene:
+1. Verify scene units (`METRIC`, `scale_length == 1.0`), color management (`AgX`), and applied scales `(1, 1, 1)`.
+2. Run `bpy` dimensional assertions against `ARCH_SPEC.md` (room clear dimensions, ceiling heights, door/window sizes, countertop/furniture heights).
+3. Run grounding (`Z` contact) and collision/overlap checks (`measure_overlap` / BVH overlap).
+4. Run `mesh_quality_check` for non-manifold geometry, loose vertices, and inverted normals.
+5. Capture multi-angle viewport screenshots (top-down plan cutaway + hero cameras) and report any visual defects.
+
+For any bug reported by the user, follow the Prove-It pattern: write a failing `bpy` assertion that reproduces the geometric defect first, fix the scene/script, then prove the assertion passes and confirm visually.
+"""

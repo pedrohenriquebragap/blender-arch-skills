@@ -1,0 +1,17 @@
+description = "Break an architectural Blender project into dependency-ordered spatial phases with verification criteria"
+
+prompt = """
+Invoke the `arch-planning-and-phasing` skill.
+
+Read `ARCH_SPEC.md` and `ARCH_STANDARDS.md` (if present). Break the architectural project into dependency-ordered phases:
+- Phase 0: Scene setup (METRIC 1:1, Outliner collections, structural grid, reference planes)
+- Phase 1: Structural shell (slabs, columns, beams, exterior & interior walls, roof)
+- Phase 2: Openings & envelope (doors, windows, glazing mullions, sills, thresholds)
+- Phase 3: Fixed architectural detailing & millwork (baseboards, ceiling shadow gaps, kitchen/bath cabinetry, stairs, sanitary fixtures)
+- Phase 4: Furniture, textiles & editorial staging
+- Phase 5: Physically based materials (PBR shaders, real-world UV scale, wood grain orientation)
+- Phase 6: Architectural lighting & 2-point perspective cameras (AgX color management)
+- Phase 7: Visual QA, optimization, and final renders / exports
+
+For each task specify: target collection, `bpy` module or Blender MCP tools, exact metric coordinates, and verification check (dimensional assertion + viewport screenshot). Save as `ARCH_PLAN.md` and confirm before starting Phase 0.
+"""

@@ -1,0 +1,13 @@
+description = "Simplify Blender Outliner hierarchy, deduplicate materials/meshes, and refactor bpy scripts without changing visual output"
+
+prompt = """
+Invoke the `scene-and-script-simplification` skill.
+
+First capture baseline viewport screenshots from hero cameras and save a `.blend` backup checkpoint.
+Then clean up without altering visual output:
+1. Organize all objects into canonical architectural collections (`00_ENV` through `06_CAMERAS`) and rename generic objects (`Cube.001` → semantic names).
+2. Convert identical repeated assets (chairs, luminaires, louvers, tiles) to linked mesh instances.
+3. Deduplicate materials and images (`MAT.001`, `MAT.002`) and purge orphan data-blocks (`scene_cleanup`).
+4. Refactor repetitive `bpy` scripts into clean, parameterized helper functions.
+5. Re-capture viewport screenshots and verify visual parity + reduced scene complexity (`scene_stats`).
+"""

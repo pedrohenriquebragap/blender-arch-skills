@@ -1,0 +1,14 @@
+description = "Run an architectural ergonomics and accessibility compliance audit (ABNT NBR 9050 / Neufert / ADA)"
+
+prompt = """
+Invoke the `spatial-accessibility-and-ergonomics` skill and run the `spatial-compliance-auditor` persona against the current Blender architectural scene.
+
+Measure actual 3D clearances using Blender MCP (`measure_distance`, `measure_dimensions`, `measure_overlap`) and `bpy` bounding-box scripts against `references/spatial-compliance-checklist.md`:
+- Corridor widths and 1.50 m turning circles
+- Door clear openings and swing conflicts
+- Stair Blondel formula (`63 <= 2h + b <= 64 cm`), headroom (`>= 2.10 m`), and guardrail heights (`>= 1.05–1.10 m`)
+- Kitchen, dining, living, bedroom, and bathroom ergonomic clearances
+- Daylight/ventilation opening ratios (NBR 15575)
+
+Deliver a structured compliance report with measured values vs. standards and exact geometric fixes for every violation.
+"""

@@ -1,0 +1,14 @@
+description = "Define and enforce the architectural project's quality contract in ARCH_STANDARDS.md"
+
+prompt = """
+Invoke the `arch-standards-and-constraints` skill.
+
+Interview the user on the quality dimensions that matter for this architectural project (supplying studio-grade defaults when they have no specific number):
+- Dimensional tolerance (default: ±2 mm millwork, ±5 mm structure)
+- Ergonomics & Code floor (default: ABNT NBR 9050 + Neufert)
+- Polycount & VRAM budget (default: ≤ 3M tris interior / ≤ 8M exterior, textures ≤ 4K hero / 2K secondary)
+- Render targets (default: Cycles AgX, 1920×1080 or 3840×2160, adaptive threshold 0.015, OIDN)
+- Naming & Outliner contract + Visual Proof mandate
+
+Write `ARCH_STANDARDS.md` in the project root and guard against any silent weakening of these thresholds during the build.
+"""

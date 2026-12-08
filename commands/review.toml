@@ -1,0 +1,16 @@
+description = "Conduct a five-axis architectural scene and bpy script review"
+
+prompt = """
+Invoke the `scene-review-and-quality` skill.
+
+Inspect the current `.blend` scene (via `get_scene_info`, `get_hierarchy`, `scene_stats`, and viewport screenshots) alongside the project's `bpy` scripts and `ARCH_SPEC.md`.
+
+Evaluate across all five axes:
+1. Dimensional & Spatial Accuracy (1:1 metric, grounded objects, applied scales)
+2. Topology, Detailing & Modifiers (manifold, bevels, baseboards/reveals, zero z-fighting)
+3. Scene Architecture & `bpy` Maintainability (Outliner collections, semantic naming, modular scripts)
+4. Material & Lighting Realism (PBR albedo/roughness, UV scale, lighting hierarchy, AgX)
+5. Render & Viewport Performance (linked instancing, polycount, VRAM/textures, light paths)
+
+Report findings categorized as Critical, Required, Optional, and Nit, with exact fixes and a clear APPROVE / REQUEST CHANGES verdict.
+"""

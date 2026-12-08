@@ -1,0 +1,21 @@
+description = "Start architectural spec-driven design — write a structured ARCH_SPEC.md before modeling in Blender"
+
+prompt = """
+Invoke the `arch-spec-driven-design` skill.
+
+First check whether `ARCH_SPEC.md` already exists in the project root — that decides which flow applies.
+
+New architectural spec (no `ARCH_SPEC.md`, or unrelated project): Begin by understanding the architectural program. Ask clarifying questions about:
+1. Building/room typology, target users, and architectural style (e.g., contemporary Brazilian, minimalist, brutalist, Scandinavian)
+2. Exact metric dimensions, room schedule, ceiling heights, and site/orientation constraints
+3. Material palette, lighting mood (daylight, golden hour, dusk/interior), and key camera viewpoints
+4. Applicable standards (ABNT NBR 9050, NBR 15575, Neufert, ADA) and final deliverables (stills, clay proofs, turntable, glTF/FBX/USD)
+
+Generate a structured `ARCH_SPEC.md` covering: Program & Objectives, Metric Room & Structural Schedule, Material & Lighting Direction, Camera Shot List, Scene Organization & `bpy`/MCP Strategy, Verification Criteria, and Boundaries (Always / Ask First / Never).
+
+If the project spans multiple spaces or floors, first propose a Spatial Capability Map (zones, shared structural grid, build dependency order) and get it approved.
+
+Save as `ARCH_SPEC.md` in the project root and confirm with the user before modeling.
+
+Delta spec (`ARCH_SPEC.md` already exists and this request modifies it): do not overwrite it — write a delta spec (e.g., `ARCH_SPEC-<change-slug>.md`) covering only the architectural change and confirm with the user.
+"""

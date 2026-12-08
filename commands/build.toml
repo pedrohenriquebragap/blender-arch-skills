@@ -1,0 +1,12 @@
+description = "Build architectural phases incrementally in Blender using bpy and Blender MCP — build, verify visually, save snapshot"
+
+prompt = """
+Invoke the `incremental-scene-building` skill (and `procedural-bpy-architecture` + `interior-and-facade-composition` as relevant).
+
+Work through the next pending phase/task in `ARCH_PLAN.md` in thin, verifiable spatial slices:
+1. Confirm active Blender scene units (`METRIC`, `1.0`) and target collection via `get_scene_info` / `get_hierarchy`.
+2. Implement the slice cleanly via modular Python (`bpy` / `bmesh`) executed through `execute_code` / `execute_script_headless` or targeted `blender-copilot` MCP tools.
+3. Apply object transforms (`scale = (1, 1, 1)`), bevel hard architectural edges, and ground objects accurately.
+4. Run geometric verification (`measure_dimensions`, `measure_overlap`, `mesh_quality_check`) AND capture visual proof (`viewport_set_view` + `get_viewport_screenshot`).
+5. Inspect the screenshot critically before advancing. Save an incremental `.blend` checkpoint and commit the `bpy` script changes.
+"""

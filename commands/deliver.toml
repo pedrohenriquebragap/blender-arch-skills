@@ -1,0 +1,57 @@
+description = "Run the pre-delivery architectural QA gate via parallel fan-out to specialist personas, then synthesize a GO/NO-GO decision"
+
+prompt = """
+Invoke the `client-delivery-and-archviz-packaging` skill.
+
+`/deliver` is a **fan-out orchestrator**. It runs three specialist architectural personas in parallel against the current `.blend` scene and `bpy` codebase, then merges their reports into a single GO/NO-GO client delivery decision with an archive/rollback plan.
+
+## Phase A — Parallel Fan-Out
+
+Spawn three subagents concurrently in a single turn:
+
+1. **`arch-scene-reviewer`** — Five-axis review (dimensional accuracy, topology/detailing, scene organization, material/lighting realism, performance) on the scene, scripts, and hero renders.
+2. **`structural-integrity-auditor`** — Constructability, gravity/load-path sanity, z-fighting, non-manifold meshes, inverted normals, missing textures, and script safety audit.
+3. **`scene-qa-engineer`** — Automated dimensional assertions against `ARCH_SPEC.md`, grounding/overlap checks, headless rebuild verification, and visual proof coverage audit.
+
+If subagents are unavailable, run each persona's review sequentially in the main context and merge the results identically.
+
+## Phase B — Merge in Main Context
+
+Synthesize all three reports plus direct checks:
+1. **Architectural & Technical Quality** — Merge Critical/Required findings from `arch-scene-reviewer` and `scene-qa-engineer`.
+2. **Structural & Geometry Integrity** — Promote any Critical/High findings from `structural-integrity-auditor` to delivery blockers.
+3. **Art Direction & Photorealism** — Verify 2-point perspective verticals, AgX exposure, lighting mood, and absence of CG tells (or invoke `archviz-art-director`).
+4. **Spatial Compliance** — Verify no severe ergonomics/NBR 9050 violations remain.
+5. **Render & Delivery Package** — Verify packed textures (`pack_all`), final high-res stills (EXR/PNG), clay/wireframe proofs, requested 3D exports (glTF/FBX/USD), and updated documentation (`ARCH_SPEC.md`, material/room schedule).
+
+## Phase C — Decision & Rollback Archive
+
+```markdown
+## Client Delivery Decision: GO | NO-GO
+
+### Delivery Blockers (Must Fix Before Sending)
+- [Source persona: Critical finding + object/camera/script]
+
+### Recommended Polish (Should Fix)
+- [Source persona: Required/Important finding]
+
+### Acknowledged Trade-Offs
+- [Trade-off + rationale]
+
+### Archive & Rollback Plan
+- Frozen `.blend` milestone snapshot: [filename + version]
+- Git commit/tag for `bpy` scripts: [tag]
+- Re-render recovery steps: [exact command]
+
+### Specialist Reports (Full)
+- [arch-scene-reviewer report]
+- [structural-integrity-auditor report]
+- [scene-qa-engineer report]
+```
+
+## Rules
+1. Run the three Phase A personas in parallel — never sequentially when subagents are available.
+2. Personas never invoke other personas; the main agent merges in Phase B.
+3. Any Critical finding defaults the verdict to NO-GO unless explicitly accepted by the user.
+4. Always save a frozen `.blend` milestone snapshot before exporting or delivering.
+"""

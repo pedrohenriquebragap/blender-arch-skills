@@ -1,0 +1,26 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "blender-arch-skills",
+  "version": "1.0.0",
+  "description": "Production-grade architectural design, BIM-inspired modeling, and photorealistic ArchViz skills for AI agents using Blender Python (bpy) and Blender MCP.",
+  "author": {
+    "name": "Pedro Henrique Braga",
+    "url": "https://github.com/pedrohenriquebragap"
+  },
+  "homepage": "https://github.com/pedrohenriquebragap/blender-arch-skills",
+  "repository": "https://github.com/pedrohenriquebragap/blender-arch-skills",
+  "license": "MIT",
+  "keywords": [
+    "blender",
+    "architecture",
+    "archviz",
+    "bpy",
+    "mcp",
+    "3d-modeling",
+    "cycles",
+    "pbr",
+    "interior-design",
+    "abnt",
+    "skills"
+  ]
+}
