@@ -1,26 +1,18 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "blender-arch-skills",
+  "displayName": "Blender Arch Skills",
   "version": "1.0.0",
-  "description": "Production-grade architectural design, BIM-inspired modeling, and photorealistic ArchViz skills for AI agents using Blender Python (bpy) and Blender MCP.",
+  "description": "Production-grade architectural design, parametric bpy modeling, and photorealistic ArchViz skills, personas, and commands for AI agents using Blender Python and Blender MCP.",
   "author": {
     "name": "Pedro Henrique Braga",
     "url": "https://github.com/pedrohenriquebragap"
   },
   "homepage": "https://github.com/pedrohenriquebragap/blender-arch-skills",
   "repository": "https://github.com/pedrohenriquebragap/blender-arch-skills",
-  "license": "MIT",
-  "keywords": [
-    "blender",
-    "architecture",
-    "archviz",
-    "bpy",
-    "mcp",
-    "3d-modeling",
-    "cycles",
-    "pbr",
-    "interior-design",
-    "abnt",
-    "skills"
+  "suggestedPrompts": [
+    "Start a new Blender architectural project brief (ARCH_SPEC.md) with metric room schedule and material palette",
+    "Build the next architectural phase incrementally in Blender using modular bpy and verify with viewport screenshots",
+    "Run a full pre-delivery architectural audit (dimensions, topology, ergonomics, art direction, and Cycles performance)"
   ]
 }
