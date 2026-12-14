@@ -1,7 +1,7 @@
 description = "Start architectural spec-driven design — write a structured ARCH_SPEC.md before modeling in Blender"
 
 prompt = """
-Invoke the `arch-spec-driven-design` skill.
+Load `using-blender-arch-skills` and read `references/arch-spec-driven-design/arch-spec-driven-design.md` (or `references/client-brief-interview/client-brief-interview.md` first if the client brief is still open/unclear).
 
 First check whether `ARCH_SPEC.md` already exists in the project root — that decides which flow applies.
 

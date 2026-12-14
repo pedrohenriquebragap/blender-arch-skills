@@ -6,15 +6,17 @@ Inspired by the architecture of [`addyosmani/agent-skills`](https://github.com/a
 
 ---
 
-## Architecture: 3 Composable Layers
+## Architecture (Antigravity-Native)
 
 | Layer | Location | Role |
 |---|---|---|
-| **Skills** | `skills/<name>/SKILL.md` | Actionable architectural & `bpy`/MCP workflows with process steps, anti-rationalization guards, red flags, and verification criteria (27 skills). |
-| **Personas** | `agents/<role>.md` | Specialist architectural review & audit subagents with clear perspectives and structured report formats (6 personas). |
-| **Slash Commands** | `commands/<cmd>.toml` | User-facing workflow entry points and multi-persona orchestrators (10 commands). |
-| **Shared References** | `references/*.md` | Reusable technical tables, Blender MCP + `bpy` idioms, ergonomics/code tables, and checklists (8 references). |
-| **Hooks** | `hooks/*.sh` | Optional session-start meta-skill injection and scene-protection hooks. |
+| **Always-On Rule** | `rules/AGENTS.md` | Enforces SI metric 1:1 scale, canonical Outliner, `AgX`, and visual/geometric proof whenever the plugin is enabled |
+| **Router Skill & Guides** | `skills/using-blender-arch-skills/` | 1 router (`SKILL.md`) + 26 on-demand lifecycle guides in `references/<name>/<name>.md` — cuts per-turn skill-index overhead by ~97% (~2,489 → ~75 tokens/turn) |
+| **Personas** | `agents/<role>.md` | 6 specialist architectural review & audit subagents with structured report formats |
+| **Slash Commands** | `commands/<cmd>.toml` | 11 workflow orchestrators (`/brief`, `/plan`, `/build`, `/verify`, `/review`, `/cleanup`, `/standards`, `/context`, `/compliance`, `/renderperf`, `/deliver`) |
+| **Shared References** | `references/*.md` | 11 reusable checklists & ArchViz guides (`bpy`/MCP patterns, Blender 5.0 guardrails, CAD/BIM/IFC, Geometry Nodes, Asset Browser, NBR 9050/Neufert) |
+| **Templates & Examples** | `templates/`, `examples/` | Ready-to-use `ARCH_SPEC.md`, `ARCH_STANDARDS.md`, `ARCH_PLAN.md`, `SCENE_CONTEXT.md`, ADR, starter `bpy` scripts, and worked `/brief`/`/deliver` samples |
+| **Optional Hooks & Validation** | `hooks/session-start.{sh,ps1}`, `scripts/` | Bash + PowerShell fallback hooks (omitting `hooks.json` so Antigravity uses `rules/AGENTS.md` without double-injection) + zero-dependency validator & `node --test` suite |
 
 ---
 
@@ -86,6 +88,7 @@ DEFINE  →  PLAN  →  BUILD  →  VERIFY  →  REVIEW  →  DELIVER
 - `/review` — Run a five-axis architectural scene & script review
 - `/cleanup` — Simplify Outliner hierarchy, materials, and `bpy` scripts
 - `/standards` — Establish and enforce `ARCH_STANDARDS.md`
+- `/context` — Initialize, update, or resume `GEMINI.md` + `SCENE_CONTEXT.md`
 - `/compliance` — Run ABNT NBR 9050 / Neufert spatial ergonomics & accessibility audit
 - `/renderperf` — Run Cycles/EEVEE render & viewport performance audit
 - `/deliver` — Pre-delivery fan-out (`arch-scene-reviewer` + `structural-integrity-auditor` + `scene-qa-engineer`) → GO/NO-GO decision
@@ -94,10 +97,18 @@ DEFINE  →  PLAN  →  BUILD  →  VERIFY  →  REVIEW  →  DELIVER
 
 ## Quick Start
 
-1. Connect a Blender MCP server (such as `blender-copilot`) and ensure Blender 4.x+ is installed.
-2. Install this repository as an agent plugin (e.g., under `~/.gemini/config/plugins/blender-arch-skills` or your agent's plugins directory).
-3. Start a new architectural project with `/brief` → `/standards` → `/plan` → `/build`.
+1. Connect a Blender MCP server (such as `blender-copilot`) and ensure Blender 4.x+ / 5.x is installed.
+2. Install this repository under `~/.gemini/config/plugins/blender-arch-skills` (macOS/Linux) or `%USERPROFILE%\.gemini\config\plugins\blender-arch-skills` (Windows PowerShell):
+   ```powershell
+   git clone https://github.com/pedrohenriquebragap/blender-arch-skills.git "$env:USERPROFILE\.gemini\config\plugins\blender-arch-skills"
+   ```
+3. Start a new architectural project with `/brief` → `/standards` → `/plan` → `/build` (and `/context` for `SCENE_CONTEXT.md` handoffs).
 4. Before presenting final renders to a client, run `/deliver`.
+5. Validate and test the plugin repository locally at any time with:
+   ```bash
+   node scripts/validate-plugin.mjs
+   node --test scripts/test-plugin.mjs
+   ```
 
 ## License
 

@@ -1,7 +1,7 @@
 description = "Define and enforce the architectural project's quality contract in ARCH_STANDARDS.md"
 
 prompt = """
-Invoke the `arch-standards-and-constraints` skill.
+Load `using-blender-arch-skills` and read `references/arch-standards-and-constraints/arch-standards-and-constraints.md`.
 
 Interview the user on the quality dimensions that matter for this architectural project (supplying studio-grade defaults when they have no specific number):
 - Dimensional tolerance (default: ±2 mm millwork, ±5 mm structure)

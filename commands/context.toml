@@ -1,0 +1,10 @@
+description = "Initialize, update, or resume token-efficient Blender project context (GEMINI.md + SCENE_CONTEXT.md)"
+
+prompt = """
+Load `using-blender-arch-skills` and read `references/blender-context-engineering/blender-context-engineering.md`.
+
+Detect the current mode first:
+- **Initialize:** If `GEMINI.md` or `SCENE_CONTEXT.md` is missing, inspect `ARCH_SPEC.md`, scene hierarchy (`get_hierarchy`), and `src/` scripts (using a read-only `research` subagent if >4 files need scanning) and create `GEMINI.md` and compact `SCENE_CONTEXT.md` (~60–120 lines, using `templates/SCENE_CONTEXT.md`).
+- **Persist / Handoff:** Record current `.blend` checkpoint, Outliner collections, camera list, completed phases, latest verification results, and exact next step in `SCENE_CONTEXT.md`.
+- **Resume (Fresh Session):** Read `GEMINI.md` + `SCENE_CONTEXT.md` only; present a 3-line status + next-step inline plan and confirm before mutating Blender.
+"""

@@ -1,7 +1,7 @@
 description = "Run a Cycles/EEVEE render and viewport performance audit via render-performance-auditor"
 
 prompt = """
-Invoke the `render-and-viewport-optimization` skill and run the `render-performance-auditor` persona against the current Blender scene.
+Load `using-blender-arch-skills`, read `references/render-and-viewport-optimization/render-and-viewport-optimization.md`, and run the `render-performance-auditor` persona against the current Blender scene.
 
 Collect real telemetry via `scene_stats`, `analyze_scene`, `render_get_settings`, and `execute_code` (mesh polycount top-10, uninstanced duplicates, image texture resolutions/VRAM, modifier subdivision levels, Cycles light paths, sampling/denoiser config).
 

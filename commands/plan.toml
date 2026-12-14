@@ -1,7 +1,7 @@
 description = "Break an architectural Blender project into dependency-ordered spatial phases with verification criteria"
 
 prompt = """
-Invoke the `arch-planning-and-phasing` skill.
+Load `using-blender-arch-skills` and read `references/arch-planning-and-phasing/arch-planning-and-phasing.md`.
 
 Read `ARCH_SPEC.md` and `ARCH_STANDARDS.md` (if present). Break the architectural project into dependency-ordered phases:
 - Phase 0: Scene setup (METRIC 1:1, Outliner collections, structural grid, reference planes)

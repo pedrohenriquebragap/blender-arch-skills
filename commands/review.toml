@@ -1,7 +1,7 @@
 description = "Conduct a five-axis architectural scene and bpy script review"
 
 prompt = """
-Invoke the `scene-review-and-quality` skill.
+Load `using-blender-arch-skills` and read `references/scene-review-and-quality/scene-review-and-quality.md`.
 
 Inspect the current `.blend` scene (via `get_scene_info`, `get_hierarchy`, `scene_stats`, and viewport screenshots) alongside the project's `bpy` scripts and `ARCH_SPEC.md`.
 

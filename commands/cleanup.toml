@@ -1,7 +1,7 @@
 description = "Simplify Blender Outliner hierarchy, deduplicate materials/meshes, and refactor bpy scripts without changing visual output"
 
 prompt = """
-Invoke the `scene-and-script-simplification` skill.
+Load `using-blender-arch-skills` and read `references/scene-and-script-simplification/scene-and-script-simplification.md`.
 
 First capture baseline viewport screenshots from hero cameras and save a `.blend` backup checkpoint.
 Then clean up without altering visual output:

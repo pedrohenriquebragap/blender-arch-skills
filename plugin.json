@@ -2,12 +2,26 @@
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "blender-arch-skills",
   "displayName": "Blender Arch Skills",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "description": "Production-grade architectural design, parametric bpy modeling, and photorealistic ArchViz skills, personas, and commands for AI agents using Blender Python and Blender MCP.",
+  "logo": "assets/logo.svg",
   "author": {
     "name": "Pedro Henrique Braga",
     "url": "https://github.com/pedrohenriquebragap"
   },
+  "license": "MIT",
+  "keywords": [
+    "blender",
+    "archviz",
+    "architecture",
+    "bpy",
+    "cycles",
+    "eevee",
+    "interior-design",
+    "antigravity",
+    "agent-skills",
+    "blender-mcp"
+  ],
   "homepage": "https://github.com/pedrohenriquebragap/blender-arch-skills",
   "repository": "https://github.com/pedrohenriquebragap/blender-arch-skills",
   "suggestedPrompts": [

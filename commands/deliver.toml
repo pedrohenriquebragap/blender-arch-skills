@@ -1,7 +1,7 @@
 description = "Run the pre-delivery architectural QA gate via parallel fan-out to specialist personas, then synthesize a GO/NO-GO decision"
 
 prompt = """
-Invoke the `client-delivery-and-archviz-packaging` skill.
+Load `using-blender-arch-skills` and read `references/client-delivery-and-archviz-packaging/client-delivery-and-archviz-packaging.md`.
 
 `/deliver` is a **fan-out orchestrator**. It runs three specialist architectural personas in parallel against the current `.blend` scene and `bpy` codebase, then merges their reports into a single GO/NO-GO client delivery decision with an archive/rollback plan.
 
@@ -22,7 +22,7 @@ Synthesize all three reports plus direct checks:
 2. **Structural & Geometry Integrity** — Promote any Critical/High findings from `structural-integrity-auditor` to delivery blockers.
 3. **Art Direction & Photorealism** — Verify 2-point perspective verticals, AgX exposure, lighting mood, and absence of CG tells (or invoke `archviz-art-director`).
 4. **Spatial Compliance** — Verify no severe ergonomics/NBR 9050 violations remain.
-5. **Render & Delivery Package** — Verify packed textures (`pack_all`), final high-res stills (EXR/PNG), clay/wireframe proofs, requested 3D exports (glTF/FBX/USD), and updated documentation (`ARCH_SPEC.md`, material/room schedule).
+5. **Render & Delivery Package** — Verify packed textures (`bpy.ops.file.pack_all()` via `execute_code`), final high-res stills (EXR/PNG), clay/wireframe proofs, requested 3D exports (glTF/FBX/USD), and updated documentation (`ARCH_SPEC.md`, material/room schedule).
 
 ## Phase C — Decision & Rollback Archive
 

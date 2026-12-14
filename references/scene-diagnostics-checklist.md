@@ -10,7 +10,7 @@ What to measure and log so every Blender architectural scene is observable, debu
 - [ ] **Orphan Data-Blocks:** Count of unlinked meshes, materials, images, and node groups (`users == 0`).
 
 ## 2. Render Benchmark Telemetry
-- [ ] Render engine (`CYCLES` / `BLENDER_EEVEE_NEXT`), compute device (`OPTIX`/`CUDA`/`HIP`/`METAL`/`CPU`).
+- [ ] Render engine (`CYCLES` / `BLENDER_EEVEE_NEXT` in Blender 4.2–4.5 or `BLENDER_EEVEE` in Blender 5.0+), compute device (`OPTIX`/`CUDA`/`HIP`/`METAL`/`CPU`).
 - [ ] Resolution (`W × H`), sample cap, adaptive threshold, denoiser (`OPENIMAGEDENOISE` / `OPTIX`), light path bounces.
 - [ ] Measured time-to-first-pixel (BVH build + shader compile) and total frame render time per camera.
 - [ ] Peak memory / VRAM reported in Cycles log.
