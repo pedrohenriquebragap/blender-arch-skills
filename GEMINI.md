@@ -36,4 +36,4 @@ scripts/      → Zero-dependency validator (validate-plugin.mjs) + test suite (
 - Every skill includes: Overview, When to Use, Process, Common Rationalizations, Red Flags, Verification
 - Run `node scripts/validate-plugin.mjs` and `node --test scripts/test-plugin.mjs` before committing
 - All dimensions use SI Metric (`m`, `cm`, `mm`) with real-world 1:1 scale (`scale = (1.0, 1.0, 1.0)`)
-- Blender 4.x+ / 5.x compatibility (`AgX` view transform, `Principled BSDF` v2 sockets, `blender-copilot` MCP tools + `bpy` / `bmesh`)
+- Blender 4.x / 5.x compatibility (tested on Blender 5.3; `AgX` view transform, `Principled BSDF` v2 sockets, `BLENDER_EEVEE` engine ID, `blender-copilot` MCP tools + `bpy` / `bmesh`)

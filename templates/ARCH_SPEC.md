@@ -1,7 +1,7 @@
 # ARCH_SPEC — <Project Title>
 
 > **Status:** Draft | Approved | In Production  
-> **Blender Version:** Blender 4.x / 5.x  
+> **Blender Version:** Blender 5.3 (4.x/5.x compatible)  
 > **Units:** SI Metric (`METRIC`, `scale_length = 1.0`, 1:1 meters)  
 > **Render Engine:** Cycles (`AgX`) | EEVEE
 

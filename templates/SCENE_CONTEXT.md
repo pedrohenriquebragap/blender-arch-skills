@@ -4,7 +4,7 @@
 
 ## Current Status
 - **Active `.blend` checkpoint:** `scenes/<project>_v001.blend`
-- **Blender Version & Engine:** Blender 4.x / 5.x · Cycles (`AgX`)
+- **Blender Version & Engine:** Blender 5.3 · Cycles (`AgX`)
 - **Completed Phases:** Phase 0 (Bootstrap), Phase 1 (Shell)
 - **Active Phase / Exact Next Step:** Phase 2.1 — Build kitchen millwork in `03_MILLWORK` and run `verify_scene.py`.
 

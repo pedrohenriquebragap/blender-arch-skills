@@ -97,7 +97,7 @@ DEFINE  →  PLAN  →  BUILD  →  VERIFY  →  REVIEW  →  DELIVER
 
 ## Quick Start
 
-1. Connect a Blender MCP server (such as `blender-copilot`) and ensure Blender 4.x+ / 5.x is installed.
+1. Connect a Blender MCP server (such as `blender-copilot`) and ensure Blender 4.x / 5.x (tested on **Blender 5.3**) is installed.
 2. Install this repository under `~/.gemini/config/plugins/blender-arch-skills` (macOS/Linux) or `%USERPROFILE%\.gemini\config\plugins\blender-arch-skills` (Windows PowerShell):
    ```powershell
    git clone https://github.com/pedrohenriquebragap/blender-arch-skills.git "$env:USERPROFILE\.gemini\config\plugins\blender-arch-skills"
