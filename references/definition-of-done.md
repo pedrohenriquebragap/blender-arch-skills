@@ -13,6 +13,7 @@ A modeling phase, room, or final architectural scene is **NOT DONE** until every
 - [ ] Zero coplanar z-fighting faces or unintended interpenetrations (`measure_overlap`).
 - [ ] Hard architectural edges have realistic micro-bevels (`1–5 mm`).
 - [ ] Architectural junctions resolved: baseboards, ceiling shadow gaps (*tabica*) or cornices, door casings/frames, window mullions/sills, cabinet reveals (`2–3 mm`).
+- [ ] Loose furniture (`04_FURNITURE`) meets ergonomic proportions, has real legs/frames/joinery with `1–3 mm` micro-bevels, subdivided organic upholstery/cushions with seams, base origin (`Z = 0`), and subtle organic placement variation (`2°–8°`).
 
 ## 3. Scene Organization & Reproducibility
 - [ ] Objects organized into canonical collections (`00_ENV` through `06_CAMERAS`).
@@ -22,7 +23,7 @@ A modeling phase, room, or final architectural scene is **NOT DONE** until every
 - [ ] `bpy` builder scripts are committed in Git and run cleanly without errors.
 
 ## 4. Materials, Lighting & Composition
-- [ ] Physically accurate `Principled BSDF` materials (proper albedo range `0.03–0.85`, roughness variation, real-world UV scale, correct wood-grain direction).
+- [ ] Physically accurate `Principled BSDF` v2 materials (albedo `0.03–0.85`, roughness variation, fabric `Sheen Weight`, `Non-Color` on Roughness/Normal/Metallic maps, real-world UV scale, and aligned wood grain).
 - [ ] Physically motivated lighting (calibrated sky/HDRI + realistic interior fixtures with color temperature hierarchy).
 - [ ] Color Management set to `AgX`.
 - [ ] Cameras set to architectural 2-point perspective (`rotation_euler.x == 90°`, vertical framing via `shift_y`), eye-level `1.45–1.60 m`, distortion-free focal lengths (`24–50 mm`).

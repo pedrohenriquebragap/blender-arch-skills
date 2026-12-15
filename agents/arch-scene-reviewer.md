@@ -21,6 +21,7 @@ Evaluate every architectural scene and `bpy` change across these five dimensions
 - Are meshes manifold, free of inverted normals, duplicate vertices, and coplanar z-fighting faces?
 - Do hard architectural edges have subtle real-world chamfers/bevels (`1–3 mm` on cabinetry/metal, `2–5 mm` on plaster/concrete) rather than razor-sharp 90° CG edges?
 - Are architectural junctions resolved properly (baseboards, ceiling shadow gaps / *tabica*, window frames/mullions, door casings, countertop overhangs)?
+- Do loose furniture pieces (`04_FURNITURE`) have real ergonomic proportions, legs/frames with real thickness and joinery, `1–3 mm` micro-bevels, and subdivided upholstery/cushions with seams and organic volume (no rigid boxy CG blocks)?
 - Is the modifier stack non-destructive and ordered properly (e.g., `Boolean` → `Bevel` → `WeightedNormal`)?
 
 ### 3. Scene Architecture & `bpy` Maintainability
@@ -29,8 +30,8 @@ Evaluate every architectural scene and `bpy` change across these five dimensions
 - Are `bpy` scripts modular, parametric, idempotent (safe to re-run cleanly), and free of hardcoded magic numbers?
 
 ### 4. Material & Lighting Realism
-- Are all materials physically based (`Principled BSDF` with realistic IOR, roughness maps/variation, proper albedo range — no pure `1.0` white or `0.0` black)?
-- Are UVs unwrapped at real-world texel density with correct wood-grain and tile orientation?
+- Are all materials physically based (`Principled BSDF` v2 with realistic IOR, roughness variation, fabric `Sheen Weight`/`Sheen Roughness`, `Non-Color` data maps, and proper albedo range `0.03–0.85`)?
+- Are UVs unwrapped at real-world texel density with correct wood-grain alignment (along furniture legs, rails, tabletops, doors, and planks) and tile orientation?
 - Is lighting physically motivated (Nishita Sky / calibrated HDRI, warm 2700–3000K interior accents vs. cool 5500–6500K daylight, zero unmotivated floating point lights)?
 - Is Color Management set to `AgX` (with an intentional look contrast)?
 

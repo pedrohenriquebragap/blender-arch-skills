@@ -21,6 +21,7 @@ Written quality contract enforced across every phase and `/deliver` gate.
 
 ## 3. Architectural Realism & PBR Floors
 - Micro-bevels (`1–5 mm`) on hard architectural edges; `2–3 mm` reveals on millwork doors/drawers.
+- Loose furniture (`04_FURNITURE`): ergonomic `1:1` proportions, real legs/joinery + `1–3 mm` micro-bevels, organic subdivided cushions/seams (no rigid CG blocks), matte fabric roughness + `Sheen Weight`, aligned wood grain, base origin (`Z = 0`), zero floating/clipping, and subtle `2°–8°` staging variation.
 - Color Management: `AgX` (`AgX - Medium Contrast` or `Medium High Contrast`).
 - Non-color maps (Roughness, Metallic, Normal, Bump, Displacement) MUST use `colorspace_settings.name = 'Non-Color'`.
 - 2-point architectural perspective on hero cameras (`rotation_euler.x == 90°`, framing via `camera.data.shift_y`).

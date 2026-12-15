@@ -71,6 +71,7 @@ test('validator fails when a lifecycle guide is unindexed in router SKILL.md', (
     const routerPath = path.join(tmp, 'skills', 'using-blender-arch-skills', 'SKILL.md');
     const updated = fs
       .readFileSync(routerPath, 'utf8')
+      .replace(/\r\n/g, '\n')
       .replace(/^.*client-brief-interview\.md`.*\n/m, '');
     fs.writeFileSync(routerPath, updated, 'utf8');
 
